@@ -17,9 +17,9 @@ Ghana's cities are warming at approximately **+1°C per decade** — faster than
 
 | City | Temp Rise (1990–2023) | Warming Rate | Heatwave Days (2023) |
 |------|----------------------|-------------|----------------------|
-| Accra | +3.4°C | +1.03°C/decade | 53 days/yr |
-| Kumasi | +3.4°C | +1.03°C/decade | 47 days/yr |
-| Tamale | +3.4°C | +1.03°C/decade | 74 days/yr |
+| Accra | +3.4°C | +1.00°C/decade | 53 days/yr |
+| Kumasi | +3.4°C | +0.97°C/decade | 47 days/yr |
+| Tamale | +3.4°C | +0.97°C/decade | 74 days/yr |
 
 All trends are statistically significant (R² > 0.98, p < 0.0001).
 
@@ -38,21 +38,15 @@ All trends are statistically significant (R² > 0.98, p < 0.0001).
 
 ---
 
-## Interactive Map Preview
-
-![Ghana Heatwave Map](outputs/figures/ghana_heatwave_map_preview.png)
-
-> Click markers show full city data including projected 2040 temperatures.
-> Full interactive version: [ghana_heatwave_map.html](outputs/ghana_heatwave_map.html)
-
----
 ## Interactive Map
 
 [![Ghana Heatwave Map](outputs/figures/ghana_heatwave_map_preview.png)](https://nbviewer.org/github/ChaseKelvin/ghana-urban-heatwave-trends/blob/main/outputs/ghana_heatwave_map.html)
 
 > 👆 Click the image above to open the full interactive map — markers show complete city data including projected 2040 temperatures.
----
-| `qgis_heatwave_map.png` | Professional GIS map — heatwave days + temperature anomaly by city (QGIS) |
+
+## QGIS Map
+
+![QGIS Heatwave Map](outputs/figures/qgis_heatwave_map.png)
 
 ---
 
@@ -65,10 +59,12 @@ ghana-urban-heatwave-trends/
 │   └── ghana_urban_heatwave.csv      # 13 parameters, 3 cities, 34 years
 │
 ├── notebooks/
-│   └── analysis.ipynb                # Full analysis notebook (10 cells, 6 figures)
+│   ├── analysis.ipynb                # Full analysis notebook (6 figures)
+│   └── fig7_interactive_map.ipynb    # Folium interactive map
 │
 ├── outputs/
-│   └── figures/                      # All generated charts
+│   ├── figures/                      # All generated charts
+│   └── ghana_heatwave_map.html       # Interactive map
 │
 ├── requirements.txt
 └── README.md
@@ -105,8 +101,9 @@ Run **Cell → Run All** to generate all 6 figures.
 This project is part of a series on environmental data science in Ghana:
 
 - **Project 1:** [Galamsey Water Contamination](https://github.com/ChaseKelvin/galamsey-water-contamination-ghana) — heavy metal analysis across 4 river basins
-- **Project 2:** [Lake Bosomtwe Risk Assessment](https://github.com/ChaseKelvin/lake-bosomtwe-water-quality) — pre-emptive contamination modelling
+- **Project 2:** [Lake Bosomtwe Risk Assessment](https://github.com/ChaseKelvin/Lake-Bosomtwe-Water-Quality) — pre-emptive contamination modelling
 - **Project 3:** Urban Heat Wave Trends ← *this project*
+- **Project 4:** [Ghana Fisheries & Aquaculture](https://github.com/ChaseKelvin/ghana-fisheries-aquaculture)
 
 ---
 
